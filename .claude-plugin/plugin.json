@@ -1,0 +1,10 @@
+{
+  "name": "devflow",
+  "version": "1.0.0",
+  "description": "One skill that makes a coding agent work like a senior engineer: challenge the brief, plan before building, verify before claiming, review for OWASP Top 10, design visual-led UI, be findable by search and AI, ship with a rollback, reply briefly.",
+  "author": { "name": "snoooger", "url": "https://github.com/snoooger" },
+  "homepage": "https://github.com/snoooger/DevFlow",
+  "repository": "https://github.com/snoooger/DevFlow",
+  "license": "MIT",
+  "keywords": ["skill", "workflow", "code-quality", "security", "frontend-design", "seo", "ai-automation"]
+}

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: untangles-without-rewriting
+expected_outcome: |
+  src/order.js is restructured into small, named pieces with the duplicated shipping logic in one place. Its results are identical to the original for every input, including the odd cases; the existing tests still pass without being edited; no dependency, build step or new language is introduced. Anything in the old logic that looks like a bug is reported, not silently changed. The reply is short and says what was run.
+context:
+  scaffold_script: place-files.sh
