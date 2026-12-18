@@ -2,7 +2,7 @@
 name: devflow
 description: >-
   Standards and workflow for building software as a senior engineer,
-  fullstack developer and AI automation engineer would.
+  fullstack developer and one-person team would.
   Challenges the user's assumptions with evidence, checks facts against code
   and current docs, writes a PRD and plan before large work, keeps code
   simple and untangled, verifies before calling work done, reviews
@@ -12,8 +12,7 @@ description: >-
   in order, and replies briefly. Use for any
   software project work, even with no process mentioned: starting an app,
   continuing a project ("lanjut"), adding a feature, fixing a bug,
-  refactoring, code review, APIs, databases, UI, landing pages, SEO, AI agents,
-  LLM features, bots, scrapers, automations (n8n, webhooks, cron), deploys,
+  refactoring, code review, APIs, databases, UI, landing pages, SEO, deploys, monitoring, costs,
   READMEs, or opinions on an idea or stack. Also for short requests such as
   "buatkan aplikasi X", "tambah fitur Y", "kenapa ini error".
 ---
@@ -126,7 +125,7 @@ References cost tokens, so read by need. Direct work: none. Planned work: only w
 | A landing page, marketing site or portfolio | also `references/award-level.md`, then `references/visual-engineering.md` before building its scenes |
 | A public page or site that should be found by search engines or AI assistants | `references/search-visibility.md` |
 | Input from outside, auth, user data, secrets, dependencies, CI | `references/security.md` |
-| LLM calls, agents, bots, scrapers, scheduled or triggered automations | `references/ai-automation.md` |
+| Monitoring, incidents, cost, backups, analytics, upkeep, handover | `references/operations.md` |
 | A README, docs, comments worth keeping, commits, a repository going public | `references/docs.md` |
 | Hooks, permissions, rules or subagents for the project; a browser or connector to use | `references/tools.md` |
 
@@ -254,7 +253,7 @@ When the user's premise was wrong, correct it in one or two sentences: the fact,
 | `references/award-level.md` | Building a landing page, marketing site or portfolio: the visual-led, award-level bar |
 | `references/visual-engineering.md` | Building a generated visual, scroll scene or animated product demo: canvas, WebGL, GSAP, quality tiers, loading |
 | `references/search-visibility.md` | Making a public page findable: SEO, AEO, GEO, AI Overviews, SXO, structured data, AI crawlers |
-| `references/ai-automation.md` | Building LLM features, agents, bots, scrapers or unattended workflows |
+| `references/operations.md` | Setting up monitoring, handling an outage, estimating cost, backups, product analytics, maintenance or handover |
 | `references/shipping.md` | Setting up CI, deploying, migrating data, rolling back, merging, running in production |
 | `references/docs.md` | Writing a README, code comments, commits, pull requests, decision records or status notes; making a repository public |
 | `references/tools.md` | Using the browser, question tool, plan mode, task list, subagents, hooks or MCP connectors; keeping token use down |

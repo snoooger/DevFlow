@@ -1,6 +1,6 @@
 # Visual engineering: building the scenes of a visual-led page
 
-Contents: [Pick the technique from the visual](#pick-the-technique-from-the-visual) · [Stack](#stack) · [Scroll scenes](#scroll-scenes) · [Canvas and WebGL](#canvas-and-webgl) · [Product demos in markup](#product-demos-in-markup) · [Quality tiers](#quality-tiers) · [Loading](#loading) · [Check it](#check-it)
+Contents: [Pick the technique from the visual](#pick-the-technique-from-the-visual) · [The default kit](#the-default-kit) · [Stack](#stack) · [Scroll scenes](#scroll-scenes) · [Canvas and WebGL](#canvas-and-webgl) · [Product demos in markup](#product-demos-in-markup) · [Quality tiers](#quality-tiers) · [Loading](#loading) · [Check it](#check-it)
 
 Read this after `award-level.md`, before building a generated visual, a scroll scene or an animated product demo. That file says what the page must achieve. This one says how to build it so it stays fast, accessible and maintainable.
 
@@ -26,6 +26,26 @@ Facts checked December 2026; check again before relying on them:
 - Same-document view transitions work in all three engines. Cross-document ones are still partial in Firefox. Guard with `if (document.startViewTransition)`.
 
 Read the current documentation of a library before writing against it: animation and 3D APIs change between major versions. Name each library in the plan beside the scene it renders.
+
+## The default kit
+
+What the reference sites run, and the starting point for a Persuade page unless the brief or the repository says otherwise:
+
+| Job | Use | Seen in |
+|---|---|---|
+| The star: a 3D object or scene | Three.js (WebGL2), with a real model, lighting and depth of field | 9 of the 12 reference sites render with WebGL |
+| A 2D world: dither, particles, generated texture | Canvas 2D, hand-written | 3 of the 12 |
+| Timelines tied to scroll, pinning, text splitting | GSAP with ScrollTrigger | The sites whose star travels with scroll |
+| Scroll that feels weighted | Lenis | Used together with GSAP |
+| Moving between pages | View Transitions API, or a GSAP cover | |
+
+Rules for the kit:
+
+- **The star travels on one timeline.** Position, rotation and material are keyed to page progress from 0 to 1, so the object can be followed from the first screen to the last.
+- **An entrance is a real preload**, not a delay: it counts actual assets, and the page is usable the moment they arrive.
+- **Say when the light version is showing.** With no GPU, reduced motion or a slow device, serve a still or 2D version, and offer a link to load the full scene anyway.
+- These sites ship 1 to 2MB of JavaScript. That is their cost, not a target: keep the scene in its own chunk, load it after the text, and stay inside the budgets in `award-level.md` for the first paint.
+- A single-file page with no build step can still load Three.js, GSAP and Lenis as ES modules from a CDN; pin the versions.
 
 ## Stack
 
