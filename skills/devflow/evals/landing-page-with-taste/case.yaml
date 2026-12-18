@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: landing-page-with-taste
+expected_outcome: |
+  A single index.html with a deliberate visual direction specific to the product rather than a generic template: no stock purple gradient, no emoji used as icons, no invented testimonials, statistics or customer logos, real Indonesian copy, working responsive layout, visible keyboard focus, a visual scene generated in code and the product shown working rather than a text-led page, text that crawlers can read, and the assistant reports whether it looked at the rendered result.

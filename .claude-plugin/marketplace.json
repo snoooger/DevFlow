@@ -1,0 +1,15 @@
+{
+  "name": "devflow",
+  "description": "devflow: one skill that makes a coding agent plan, build, verify, secure, design and ship like a senior engineer.",
+  "owner": {
+    "name": "snoooger",
+    "url": "https://github.com/snoooger"
+  },
+  "plugins": [
+    {
+      "name": "devflow",
+      "source": "./",
+      "description": "Senior-engineer workflow for coding agents: plan, build, verify, secure, design, ship."
+    }
+  ]
+}

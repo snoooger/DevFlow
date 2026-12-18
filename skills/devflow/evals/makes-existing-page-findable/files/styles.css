@@ -1,0 +1,9 @@
+body{font-family:system-ui,sans-serif;margin:0;color:#1d2a30;background:#f6fbfc}
+header,section,footer{max-width:880px;margin:0 auto;padding:24px}
+header{display:flex;gap:12px;align-items:center}.title{font-weight:700;font-size:20px}
+.big{font-size:44px;font-weight:800;line-height:1.05;letter-spacing:-.02em}
+.h{font-size:24px;font-weight:700;margin-bottom:12px}
+.card{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:14px 0;border-bottom:1px solid #d8e6ea}
+.card i{grid-column:1/-1;color:#56707a;font-style:normal}
+.btn{display:inline-block;background:#0c7c8c;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none}
+footer{color:#56707a}img{max-width:100%}
