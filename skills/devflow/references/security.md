@@ -141,13 +141,13 @@ Use this to label findings and to check coverage at the end, not as the review m
 | A05 Injection | Input that becomes a query, command, path, URL or markup |
 | A06 Insecure Design | Design time: abuse cases and invariants; money, quotas and multi-step flows; rate and cost |
 | A07 Authentication Failures | Authentication and sessions |
-| A08 Software or Data Integrity Failures | Webhook signatures (`ai-automation.md`); deserialisation; pinned actions |
+| A08 Software or Data Integrity Failures | Webhook signatures; deserialisation; pinned actions |
 | A09 Security Logging & Alerting Failures | Log auth failures and admin actions without secrets; alert on them (`code-quality.md`, Observability) |
 | A10 Mishandling of Exceptional Conditions | Deny when a check fails; no swallowed errors; transactions (`code-quality.md`, Errors) |
 
 ## LLM applications
 
-When the system calls a model, also check these. Source: OWASP Top 10 for LLM Applications 2025 (genai.owasp.org). Build guidance is in `ai-automation.md`.
+When the system calls a model, also check these. Source: OWASP Top 10 for LLM Applications 2025 (genai.owasp.org).
 
 | Risk | Check |
 |---|---|

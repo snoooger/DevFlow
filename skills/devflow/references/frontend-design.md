@@ -55,9 +55,10 @@ Take principles, never material: no copied code, assets, text or whole compositi
 Before writing interface code for anything new, write this down: in the plan for Specified work, otherwise in `docs/DESIGN.md` or, for a single-file page, a comment block at the top of the file. The reply carries only the idea, in one sentence. Every field must be concrete enough to check the result against. If a field reads like a mood ("clean, modern, trustworthy"), the direction is not decided yet.
 
 - **Subject and reader.** What the product is, who is looking, and what they should do or understand. If the brief does not say, propose it and mark it as your call.
-- **Source material.** Things from the subject's own world that the design can draw on: its objects, documents, tools, vocabulary, places. A bookkeeping app has ledgers, stamps and receipts; a climbing gym has route grades and chalk. This is where a design that could not belong to anyone else comes from.
-- **The rut.** One line on what a page in this category usually looks like, and one on the obvious opposite of that. Both are defaults; aim at neither.
+- **Source material.** Things only this subject has: its object, its place, its motion, its material. Choose **one** to be the star of the page, rendered with real light and depth (3D, canvas or photography), not drawn flat and scattered. A cork coaster turning in warm light is a star; ledgers, stamps and receipts strewn as decoration are a costume.
+- **The rut.** One line on what a page in this category usually looks like, and one on the obvious opposite of that. Both are defaults; aim at neither. Escape it with a stronger idea carried all the way through, not with surface noise added to an ordinary layout.
 - **References.** The sites you looked at and the principle taken from each.
+- **Family** (Persuade surfaces). Quiet luxury, loud and expressive, or technical and precise, from *The house finish* in `award-level.md`, with the reason.
 - **Colour.** The strategy first (for example: ink on paper with one signal colour; a dark tool with colour only for status; two brand hues in tension), then four to six named values with their roles. Decide light or dark from where and when it will be used, not from fashion.
 - **Type.** The families and what each is for, chosen for this subject, and the scale. One family is often enough; if two, make them clearly different.
 - **Layout.** One sentence and a rough text wireframe of the main view, including what is aligned to what.

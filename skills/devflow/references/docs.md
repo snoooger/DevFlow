@@ -30,6 +30,8 @@ Rules that separate a good README from a long one:
 - **No empty headings.** If a section has no content yet, it does not exist yet.
 - **Updated in the same commit** as the behaviour it describes.
 
+**A public README is visual-led, like a landing page.** A banner, a results graphic, a screenshot of the output and a diagram of the flow carry it; each is generated in code (SVG) or captured from the real product, in one visual style, with alt text. Words are captions: aim under 350 words, with install in the first screen and everything else linked from `docs/`.
+
 What the most-starred READMEs have in common, in the order a visitor meets it: a name and one line; proof within the first screen (output, screenshot or recording); a way to try it in under a minute; an honest "what this is not"; and, where alternatives exist, a short table of how this differs from them. Everything else is behind a link.
 
 A project with more than a handful of modules also gets `docs/ARCHITECTURE.md`: one diagram (Mermaid, so it lives in the repository as text), the parts, and how a request or job flows through them.

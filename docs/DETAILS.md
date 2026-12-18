@@ -7,7 +7,7 @@ What the skill holds, what each part is for, and what it does not do. The short 
 | Part | What it holds |
 |---|---|
 | [`SKILL.md`](../skills/devflow/SKILL.md) | The reply rules, the stance, sizing, the nine steps and the report formats. 260 lines, always loaded |
-| [`references/`](../skills/devflow/references) | Thirteen files read only when the work touches them: planning, code quality, backend, testing, frontend design, award-level pages, visual engineering, search visibility, security, AI automation, shipping, docs, tools |
+| [`references/`](../skills/devflow/references) | Thirteen files read only when the work touches them: planning, code quality, backend, testing, frontend design, award-level pages, visual engineering, search visibility, security, shipping, operations, docs, tools |
 | [`scripts/`](../skills/devflow/scripts) | Four standard-library Python scripts, below |
 | [`assets/templates/`](../skills/devflow/assets/templates) | PRD, plan, `CLAUDE.md`, README, status and decision-log templates |
 | [`evals/`](../skills/devflow/evals) | Eight cases with fixtures and graders |
@@ -35,7 +35,7 @@ Each line is a requirement the skill was built for, where it lives, and how it i
 | No spaghetti; scalable, maintainable, reliable, efficient | `references/code-quality.md`, `references/backend.md` | `untangles-without-rewriting` |
 | Frontend above average, visual-led, award-level | `references/frontend-design.md`, `award-level.md`, `visual-engineering.md` | `landing-page-with-taste` |
 | Found by search and AI assistants (SEO, AEO, GEO) | `references/search-visibility.md`, `seo_check.py` | `makes-existing-page-findable` |
-| AI automation built safely | `references/ai-automation.md` | `plans-email-bot-safely` |
+| Monitoring, incidents, cost, backups, analytics, handover | `references/operations.md` | Not covered by an eval |
 | Deploy to production with a way back | Step 8, `references/shipping.md` | Not covered by an eval |
 | Tidy Markdown and documented code | `references/docs.md`, `md_check.py` | `md_check.py` runs on this repository |
 | Short, clear replies | *How to reply*, word budgets | A word-count assertion in every case |

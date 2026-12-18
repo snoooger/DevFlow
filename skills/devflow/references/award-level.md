@@ -1,6 +1,6 @@
 # Award-level pages: the bar for Persuade surfaces
 
-Contents: [The house standard](#the-house-standard) · [What a jury scores](#what-a-jury-scores) · [Visual first](#visual-first) · [Clean versus award-level](#clean-versus-award-level) · [Type and space](#type-and-space) · [Motion](#motion) · [Techniques](#techniques) · [Budgets and floors](#budgets-and-floors) · [Imagery](#imagery) · [How it goes wrong](#how-it-goes-wrong) · [Score before you show](#score-before-you-show)
+Contents: [The house standard](#the-house-standard) · [The house finish](#the-house-finish) · [What a jury scores](#what-a-jury-scores) · [Visual first](#visual-first) · [Clean versus award-level](#clean-versus-award-level) · [Type and space](#type-and-space) · [Motion](#motion) · [Techniques](#techniques) · [Budgets and floors](#budgets-and-floors) · [Imagery](#imagery) · [How it goes wrong](#how-it-goes-wrong) · [Score before you show](#score-before-you-show)
 
 Read this with `frontend-design.md` for a landing page, marketing site, portfolio or launch page. Aim at the level of a juried "Site of the Day" unless the brief asks for something plainer. It does not apply to dashboards and tools: there, calm and speed are the craft.
 
@@ -15,6 +15,38 @@ When the owner has named reference sites, in the brief or in `CLAUDE.md`, those 
 - **Scrolling tells the story.** Pinned stages, timelines tied to scroll position, text that reveals as you move.
 - **Few words, set large.** Headlines of two to ten words at 80 to 140px; supporting lines of a dozen words.
 - **Engineering under the show.** A lighter tier for weak devices, a still version for reduced motion, lazy loading, dark mode, several languages, structured data.
+
+## The house finish
+
+Drawn from a dozen sites the owner named as the bar (December 2026). They differ widely in mood. What they share is **full commitment to one idea**, carried by rendering, type and motion.
+
+### Eight things every such page has
+
+1. **A star.** One object or world, rendered in 3D or on canvas, that the page is about: a bottle cap, a cork coaster, a drinks can, a desk seen from above, a video shop, a pixelated sphere. It may be the product itself, made beautiful. It is never a pasted illustration or a flat themed costume.
+2. **The star travels.** It turns, moves, opens or changes with scroll through the whole page, not only in the hero.
+3. **An entrance.** A moment before the page: a loader that counts, a single key to press, a name alone on the screen. Short, and skipped under reduced motion.
+4. **Type as image.** Either enormous (filling the viewport width, cropped by the edge, a figure such as "$760M+" as the whole screen) or a refined serif or thin grotesque set large and calm. Never medium.
+5. **Few words per screen.** One message, much space.
+6. **A committed palette.** One dominant colour and neutrals. Saturated or muted, but one decision.
+7. **A change of key midway.** Dark turns to light, giant scale turns small, the 3D scene gives way to a plain editorial section. A page in one key throughout reads as a template.
+8. **Finished detail.** A floating capsule navigation, designed hover and cursor states, page transitions, a lighter version when there is no GPU, said plainly on the page.
+
+### Three families: choose one, do not mix
+
+| Family | Feels like | Type | Colour | The star | Motion |
+|---|---|---|---|---|---|
+| **Quiet luxury** | A private bank, a craft object, a studio | A condensed or classic serif, often with one italic phrase; or a thin grotesque. Weight 300 to 500 | Warm neutrals, earth, soft daylight; one muted accent | A photographed or softly lit 3D object or landscape, shallow depth of field | Slow: fades, parallax, the object turning a few degrees |
+| **Loud and expressive** | A drinks brand, a designer's portfolio, a game | Display faces with character (blackletter, swash, chrome), filling the screen | One or two saturated hues at full strength, gradients between them | Playful 3D that tumbles, collides or can be thrown; characters | Fast and physical: inertia, overshoot on objects, marquee rows |
+| **Technical and precise** | A developer tool, a fund, an AI platform | A neutral grotesque at regular weight, tight; small mono labels only where data is shown | Near-black or near-white, one bright accent, hairlines | Light, particles, a data-driven shape, live interface panels | Exact: scrubbed timelines, counters, grid reveals |
+
+Pick the family from the subject and the audience, write it in the direction record, and commit: type, colour, star and motion all from the same row. A quiet-luxury layout with a loud typeface is the commonest way to miss.
+
+### Check the first screen and the whole scroll
+
+1. **Squint.** At thumbnail size the first screen is one picture and one line of text.
+2. **Name the star** in three words, and point to where it is on every second screen of scroll.
+3. **Find the change of key.** If every screen has the same background and scale, add one.
+4. **Swap.** Put your screenshots beside the reference sites. If yours looks more ordinary, flatter or more hesitant, it is not finished.
 
 ## What a jury scores
 
@@ -125,6 +157,8 @@ Never present a stock or generated picture as the owner's product, people or pla
 
 - **Text-led.** Screens that are only words and boxes.
 - **A visual from nowhere.** Gradient blobs, generic particles, a spinning shape with no tie to the subject. The visual comes from the source material or it is wallpaper.
+- **A costume instead of a star.** The subject's props drawn flat and scattered as decoration: paper, stamps, tape. One object rendered with real light and depth is a star; many flat ones are a theme.
+- **Half commitment.** A bold idea in the hero and a template below it; or a family's type with another family's motion.
 - **A still page where the idea needed motion.** The technique was chosen for convenience, not for the visual.
 - Effects covering weak type, spacing or copy. Fix the fundamentals first; they are 40% of the score.
 - Scenes in clashing styles, or several things moving for attention at once.

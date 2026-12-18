@@ -1,6 +1,6 @@
 # Planning: premise, PRD and implementation plan
 
-Contents: [Test the premise](#test-the-premise) · [What to ask](#what-to-ask) · [The PRD](#the-prd) · [Approaches](#approaches) · [Choosing a stack](#choosing-a-stack) · [The plan](#the-plan) · [Approval](#approval) · [Before you show it](#before-you-show-it)
+Contents: [Test the premise](#test-the-premise) · [What to ask](#what-to-ask) · [The PRD](#the-prd) · [Approaches](#approaches) · [Choosing a stack](#choosing-a-stack) · [The plan](#the-plan) · [Estimate and cut](#estimate-and-cut) · [Approval](#approval) · [Before you show it](#before-you-show-it)
 
 Templates are created by `scripts/scaffold.py --spec` as `docs/PRD.md` and `docs/PLAN.md`. Fill every slot or delete it; an empty heading is worse than no heading.
 
@@ -89,6 +89,16 @@ Slice 1 of a new project is the thinnest path through the whole system, running 
 **Considered, not built.** Safeguards and mechanisms you decided against, one line each with the condition that would bring them back. This is different from *Later*, which holds work that is wanted but deferred.
 
 Do not put code in the plan. A plan longer than the code it describes has written the code instead.
+
+## Estimate and cut
+
+A plan the owner cannot finish is not a plan.
+
+- **Size each slice** as small (under half a day), medium (a day or two) or large. Split anything large. Give a range, and name the slice that could blow it.
+- **Version one is the smallest thing a real user can finish the main task with.** Sort every requirement into *must*, *should* and *later*. If more than about half are *must*, sort again.
+- **Cut scope, not quality.** Drop a feature before dropping tests, security review or the rollback.
+- **Cost belongs in the plan:** the monthly estimate from `operations.md`, at the expected size and at ten times it.
+- **Name what is being postponed** and what would make it urgent, so *later* is a decision and not a forgotten item.
 
 ## Approval
 

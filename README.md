@@ -26,7 +26,7 @@ Then just work. It loads by itself on any development request.
 
 | Without | With devflow |
 |---|---|
-| ![A light page with a static ledger mock-up](docs/assets/landing-without-skill.jpg) | ![A dark page drawn on canvas with an invoice the visitor can fill in](docs/assets/landing-with-devflow.jpg) |
+| ![A light page with a static ledger mock-up](docs/assets/landing-without-skill.jpg) | ![A dawn landscape of terraced fields rendered on canvas, a light headline and three floating product cards](docs/assets/landing-with-devflow.jpg) |
 
 Same model, same one-line brief.
 

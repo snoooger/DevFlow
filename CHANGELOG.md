@@ -2,6 +2,25 @@
 
 Notable changes to the skill. Versions follow [Semantic Versioning](https://semver.org/).
 
+## 1.1.0 - 2026-12-18
+
+### Added
+
+- `references/operations.md`: monitoring, incidents, cost, backups and restores, product analytics, maintenance and handover.
+- Estimating and cutting scope in `references/planning.md`.
+- Accessibility and page speed as release gates in `references/shipping.md`.
+- A design standard drawn from twelve reference sites: eight shared traits, three families (quiet luxury, loud and expressive, technical and precise) and a default rendering kit (Three.js, GSAP, Lenis).
+- A rule that a public README is visual-led and short.
+
+### Changed
+
+- The reply-length rule now says what to cut first and where the rest goes.
+- The README is about 300 words with four graphics; the detail moved to `docs/DETAILS.md`.
+
+### Removed
+
+- `references/ai-automation.md`. The security checks for applications that call a model remain in `references/security.md`.
+
 ## 1.0.0 - 2026-12-18
 
 First public release.

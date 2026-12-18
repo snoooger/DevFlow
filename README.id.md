@@ -26,7 +26,7 @@ Lalu bekerja seperti biasa. Skill aktif sendiri pada setiap permintaan pengemban
 
 | Tanpa | Dengan devflow |
 |---|---|
-| ![A light page with a static ledger mock-up](docs/assets/landing-without-skill.jpg) | ![A dark page drawn on canvas with an invoice the visitor can fill in](docs/assets/landing-with-devflow.jpg) |
+| ![A light page with a static ledger mock-up](docs/assets/landing-without-skill.jpg) | ![Lanskap sawah berundak saat fajar yang dirender di canvas, judul berhuruf ringan dan tiga kartu produk melayang](docs/assets/landing-with-devflow.jpg) |
 
 Model sama, brief satu kalimat yang sama.
 

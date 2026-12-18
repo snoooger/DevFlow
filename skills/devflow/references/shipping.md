@@ -52,6 +52,7 @@ Once, before real users arrive:
 
 - The commit to be released has passed every check. A green run proves only the tree it ran on: after a merge or rebase, run again.
 - The production build has run, not just the dev server.
+- For anything users look at: the accessibility floor in `frontend-design.md` holds (keyboard path, contrast, labels, focus), and the main page meets the speed targets (largest content within 2.5s, interaction under 200ms, layout shift under 0.1) on a throttled phone profile. These block a release the same way a failing test does.
 - New environment variables exist on the platform.
 - You have written down the rollback: which release to return to, and what would make you do it (health check failing, error rate up, the main flow broken).
 - For a risky feature, there is a switch to turn it off without a deploy.
@@ -95,7 +96,7 @@ Afterwards, write in `docs/STATUS.md` what happened, the cause, and the check th
 
 ## Running it
 
-A small project needs little, but it needs these:
+A small project needs little, but it needs these. `operations.md` has the detail: monitoring, incidents, cost, backups, analytics, maintenance and handover.
 
 - **Know when it is down.** An uptime check on the health endpoint that notifies you.
 - **Know when it errors.** Error tracking that reaches a place you look. Logs as structured events with a request or run id, and no secrets or personal data in them.
